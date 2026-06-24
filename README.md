@@ -29,7 +29,6 @@
 - 🔧 Backend Developer with **4 years of coding** and **1.5+ years professional experience**
 - 🏗️ Specialized in **REST APIs**, **async systems**, and **DDD architecture**
 - 🤖 Actively use AI coding agents: **Claude Code**, **OpenAI Codex**, **Antigravity**
-- 🎓 Built **Zoora LMS** — an enterprise-grade platform with **184 API endpoints** across **26 modules**
 - 📍 Based in Isfahan, Iran
 
 ---
