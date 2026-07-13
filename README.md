@@ -91,7 +91,7 @@
 
 | Project | Description | Stack |
 |--------|-------------|-------|
-| 🎓 **Zoora LMS** | Enterprise Learning Management System · 184 endpoints · 26 modules · DDD · WebSocket · Async | Go · Gin · Next.js · PostgreSQL · JWT |
+| 🎓 **[Zoora LMS](https://www.zoora.ir)** | Enterprise Learning Management System · 184 endpoints · 26 modules · DDD · WebSocket · Async | Go · Gin · Next.js · PostgreSQL · JWT |
 | 💬 **[Devit](https://github.com/Alireza-Faraji-1383/devit)** | Developer social network · Posts, comments, follows · Async notifications · 75%+ test coverage | Python · Django · Celery · Docker |
 | 🛒 **[Pishkhan](https://github.com/Alireza-Faraji-1383/Pishkhan)** | E-commerce platform · Product catalog · Cart · Swagger-documented API | Python · Django · DRF · PostgreSQL |
 
