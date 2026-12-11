@@ -26,7 +26,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔧 Backend Developer with **4 years of coding** and **1.5+ years professional experience**
+- 🔧 Backend Developer with **6 years of coding** and **3+ years professional experience**
 - 🏗️ Specialized in **REST APIs**, **async systems**, and **DDD architecture**
 - 🤖 Actively use AI coding agents: **Claude Code**, **OpenAI Codex**, **Antigravity**
 - 📍 Based in Isfahan, Iran
